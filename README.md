@@ -143,7 +143,7 @@ Une sélection de plateformes complètes conçues, architecturées et déployée
     </tr>
     <tr>
       <td><b>PromptHUB V5</b></td>
-      <td>Bibliothèque interactive de plus de 23 000 prompts IA testés, simulateur de rendu en direct par persona et architecture d'expérimentation pour ingénierie de prompts.</td>
+      <td>Bibliothèque interactive de près de 25 000 prompts IA testés, simulateur de rendu en direct par persona et architecture d'expérimentation pour ingénierie de prompts.</td>
       <td><code>React</code> <code>Vite</code> <code>Tailwind</code> <code>AI Simulator</code></td>
       <td><a href="https://prompthub.produitdigitaux.site/">Visiter</a></td>
     </tr>
