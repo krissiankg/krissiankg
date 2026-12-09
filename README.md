@@ -19,7 +19,7 @@
     <a href="https://gchristian.online/"><img src="https://img.shields.io/badge/Portfolio-gchristian.online-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
     <a href="https://offre.guelichweb.online/#portfolio"><img src="https://img.shields.io/badge/Showcase-Live_Projects-6366f1?style=for-the-badge&logo=firefox&logoColor=white" alt="Showcase" /></a>
     <a href="mailto:krissiankg@gmail.com"><img src="https://img.shields.io/badge/Email-krissiankg@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://www.linkedin.com/in/christian-guegueligue-a66876188/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://www.linkedin.com/in/christianguegueligue/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   </p>
 
   <p>
@@ -231,7 +231,7 @@ Une sélection de plateformes complètes conçues, architecturées et déployée
   <p>
     🌐 <a href="https://gchristian.online/">gchristian.online</a>
     · 🚀 <a href="https://offre.guelichweb.online/#portfolio">Portfolio Showcase</a>
-    · 💼 <a href="https://www.linkedin.com/in/christian-guegueligue-a66876188/">LinkedIn</a>
+    · 💼 <a href="https://www.linkedin.com/in/christianguegueligue/">LinkedIn</a>
     · ✉️ <a href="mailto:krissiankg@gmail.com">krissiankg@gmail.com</a>
   </p>
 
