@@ -37,7 +37,7 @@
 
 - 🧠 **Vibe Coder dans l’âme** : Je combine intuition produit, ingénierie logicielle rigoureuse et synergie humain-IA pour concevoir et déployer des applications complètes en un temps record.
 - 🔭 En train de bâtir des **agents IA autonomes**, des architectures SaaS distribuées et des moteurs de workflow nouvelle génération.
-- ⚡ **AI-First Tooling** : Développement intensif avec **Cursor AI**, **Google DeepMind Antigravity**, **Claude 3.5 Sonnet** et des modèles de raisonnement avancés.
+- ⚡ **AI-First Tooling** : Développement intensif avec **Cursor AI**, **Google DeepMind Antigravity**, **Claude Code** et des modèles de raisonnement avancés.
 - 🛠️ Expertise Full-Stack complète : **Next.js (App Router / Turbopack)**, **React 18/19**, **TypeScript**, **Supabase**, **Node.js**, **Tailwind CSS** et environnements **Linux VPS**.
 - 🤖 Maîtrise des orchestrateurs d'automatisation : **n8n**, **Make**, intégrations API complexes, webhooks et pipelines temps réel.
 - 🎨 Design interactif, Glassmorphism, animations fluides (**Framer Motion**, **Three.js**) et applications multimédias (**WebGPU**, **WebCodecs**, **WASM**).
@@ -72,7 +72,7 @@
 <p>
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
   <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/Claude_3.5_Sonnet-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/OpenAI_o3%2F4o-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/v0.dev-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="v0 by Vercel" />
   <img src="https://img.shields.io/badge/Bolt.new-FF5722?style=for-the-badge&logo=stackblitz&logoColor=white" alt="Bolt.new" />
@@ -143,7 +143,7 @@ Une sélection de plateformes complètes conçues, architecturées et déployée
     </tr>
     <tr>
       <td><b>PromptHUB V5</b></td>
-      <td>Bibliothèque interactive de plus de 200 prompts IA testés, simulateur de rendu en direct par persona et architecture d'expérimentation pour ingénierie de prompts.</td>
+      <td>Bibliothèque interactive de plus de 23 000 prompts IA testés, simulateur de rendu en direct par persona et architecture d'expérimentation pour ingénierie de prompts.</td>
       <td><code>React</code> <code>Vite</code> <code>Tailwind</code> <code>AI Simulator</code></td>
       <td><a href="https://prompthub.produitdigitaux.site/">Visiter</a></td>
     </tr>
